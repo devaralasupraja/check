@@ -3,7 +3,8 @@ body {
   justify-content: center;
   align-items: center;
   height: 100vh;
-  background: #f0f0f0;
+  /* background-color: blue; */
+  background-color: aqua;
   font-family: Arial, sans-serif;
 }
 
